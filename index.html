@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sanket Shinde — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f4f8f9;
+      --card:#ffffff;
+      --accent:#10a98a;
+      --muted:#6b7280;
+      --dark:#0f1724;
+      --shadow: 0 12px 24px rgba(16, 169, 138, 0.06), 0 4px 8px rgba(2,6,23,0.04);
+      --radius:14px;
+      --container:1200px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color:var(--dark);
+    }
+    .wrap{max-width:var(--container);margin:0 auto;padding:24px;}
+    header{
+      background:#fff;
+      position:sticky;
+      top:0;
+      z-index:20;
+      box-shadow:0 2px 8px rgba(0,0,0,0.04);
+    }
+    .nav{
+      display:flex;justify-content:space-between;align-items:center;
+      max-width:var(--container);margin:0 auto;padding:14px 20px;
+    }
+    .brand{color:var(--accent);font-weight:700;font-size:20px;}
+    nav ul{display:flex;gap:18px;list-style:none;padding:0;margin:0;}
+    nav a{text-decoration:none;color:var(--muted);font-weight:600;}
+    nav a:hover{color:var(--dark);}
+    /* hero */
+    .hero{display:grid;grid-template-columns:360px 1fr;gap:48px;align-items:center;padding:56px 20px;}
+    .profile-bubble{
+      width:210px;height:210px;border-radius:50%;
+      border:6px solid rgba(16,169,138,0.14);
+      display:flex;align-items:center;justify-content:center;
+      background:#fff;box-shadow:0 18px 35px rgba(2,6,23,0.06);
+      font-weight:600;color:var(--muted);font-size:20px;
+      background-image: url('sanket.jpg');
+      background-size:cover;
+      background-repeat: no-repeat;
+      justify-content: center;
+      align-items: center;
+      border-radius: "50%";
+    }
+    .hero-right h1{margin:0 0 8px;font-size:36px;font-weight:800;}
+    .hero-right .accent{color:var(--accent);}
+    .hero-right p{color:var(--muted);}
+    .btn{
+      display:inline-flex;align-items:center;gap:8px;
+      background:var(--accent);color:#fff;padding:10px 18px;
+      border-radius:999px;text-decoration:none;font-weight:700;
+    }
+    /* panels */
+    .panel{background:var(--card);border-radius:16px;padding:28px;box-shadow:var(--shadow);margin-bottom:30px;}
+    .panel h2{text-align:center;font-weight:800;}
+    .edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+    .card-small{background:#f7fafb;padding:22px;border-radius:12px;text-align:center;}
+    /* skills */
+    .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:20px;}
+    .skill-card{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:18px;text-align:center;}
+    .skill-card img{width:40px;height:40px;margin-bottom:8px;}
+    .skill-card h3{margin:0;font-size:14px;}
+    .skill-card p{margin:0;color:var(--muted);font-size:12px;}
+    /* projects */
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:20px;}
+    .project-card{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:18px;}
+    .project-card h3{margin:0 0 6px;font-size:18px;}
+    .project-card p{margin:0 0 12px;color:var(--muted);font-size:14px;}
+    .project-card a{color:var(--accent);text-decoration:none;font-size:14px;font-weight:600;}
+    /* contact */
+    .contact-card{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:22px;text-align:center;}
+    .contact-card p{margin:0 0 14px;color:var(--muted);}
+    .social-links{display:flex;justify-content:center;gap:20px;}
+    .social-links a{color:var(--dark);font-size:20px;text-decoration:none;}
+    .social-links a:hover{color:var(--accent);}
+    /* footer */
+    footer{background:#f1f3f4;text-align:center;padding:14px;font-size:13px;color:var(--muted);}
+    /* responsive */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;gap:28px;padding:36px 20px;}
+      .hero-right h1{font-size:28px;}
+      .profile-bubble{width:170px;height:170px;}
+      .edu-grid{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">Sanket Shinde</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left"><div class="profile-bubble"></div></div>
+    <div class="hero-right">
+      <h1>Hello, I'm <span class="accent">Sanket Shinde</span></h1>
+      <p>A passionate <strong>UI/UX developer</strong> focused on building exceptional digital experiences.</p>
+      <a class="btn" href="Sanket_Resume.pdf" download>Download CV</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <div id="about" class="panel">
+    <h2>About Me</h2>
+    <p>I am a dedicated software engineer with over 5 years of experience in developing robust and scalable web applications...</p>
+  </div>
+
+  <!-- EDUCATION -->
+  <div id="education" class="panel">
+    <h2>Education & Experience</h2>
+    <div class="edu-grid">
+      <div class="card-small"><h3>Education</h3><p>BCA ( Bachelor of Computer Applications)</p></div>
+      <div class="card-small"><h3>Experience</h3><p>2 Years</p></div>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div id="skills" class="panel">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/html-5.png"/><h3>HTML</h3><p>Markup Language</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/css3.png"/><h3>CSS</h3><p>Styling Language</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/javascript.png"/><h3>JavaScript</h3><p>Programming Language</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/react-native.png"/><h3>React.js</h3><p>Front-End Library</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/nodejs.png"/><h3>Node.js</h3><p>Back-End Runtime</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/java-coffee-cup-logo.png"/><h3>Java</h3><p>Programming Language</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/spring-logo.png"/><h3>Spring Boot</h3><p>Framework</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/mysql-logo.png"/><h3>MySQL</h3><p>Database</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/google-cloud.png"/><h3>GCP</h3><p>Cloud Platform</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/amazon-web-services.png"/><h3>AWS</h3><p>Cloud Services</p></div>
+      <div class="skill-card"><img src="https://img.icons8.com/color/48/git.png"/><h3>GIT</h3><p>Version Control</p></div>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div id="projects" class="panel">
+    <h2>Recent Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card"><h3>Project 1</h3><p>Online Book Shopping 1 - A brief description...</p><a href="#">View Project →</a></div>
+      <div class="project-card"><h3>Project 2</h3><p>India responsive 2 - A brief description...</p><a href="#">View Project →</a></div>
+      <div class="project-card"><h3>Project 3</h3><p>Bean & Blossome Coffee Shop 3 - A brief description...</p><a href="#">View Project →</a></div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div id="contact" class="panel">
+    <h2>Get In Touch</h2>
+    <div class="contact-card">
+      <p>I'm currently open to new opportunities. Feel free to reach out to me!</p>
+      <div class="social-links">
+        <a href="#"><img src="https://img.icons8.com/material-outlined/24/000000/new-post.png"/></a>
+        <a href="https://www.linkedin.com/in/sanket-shinde-5000272a6"><img src="https://img.icons8.com/ios-filled/24/000000/linkedin.png"/></a>
+        <a href="https://github.com/sanket3356"><img src="https://img.icons8.com/ios-filled/24/000000/github.png"/></a>
+        <a href="https://x.com/Sanket3356"><img src="https://img.icons8.com/ios-filled/24/000000/twitter.png"/></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  © 2024 Sanket Shinde. All rights reserved.
+</footer>
+
+</body>
+</html>
